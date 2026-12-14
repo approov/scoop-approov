@@ -21,8 +21,10 @@ your Approov account, apps, devices, policies and secrets.
 ```powershell
 scoop bucket add approov https://github.com/approov/scoop-approov
 scoop install approov
-approov --version
+approov
 ```
+
+Running `approov` with no arguments prints the installed version, then the list of commands.
 
 Upgrade later with:
 
@@ -59,8 +61,7 @@ If you *can* elevate and would rather have a conventional system-wide install wi
 SHA-256. Scoop verifies that checksum on download, so a corrupted or substituted archive fails
 before anything is installed.
 
-The executable inside the archive is signed with an Extended Validation (EV) code-signing
-certificate. Every release also ships `SHA256SUMS` and a detached PGP signature
+The executable inside the archive is Authenticode-signed by Approov Limited. Every release also ships `SHA256SUMS` and a detached PGP signature
 (`SHA256SUMS.asc`) if you want to verify independently — see
 [verifying your download](https://github.com/approov/approov-cli#verify-your-download).
 
@@ -80,8 +81,8 @@ Questions or problems with the CLI or with this bucket:
 
 **[support@approov.io](mailto:support@approov.io)**
 
-Please include your Windows version, the output of `approov --version`, the command you ran and
-its full output. For a Scoop-specific problem, `scoop info approov` is useful too.
+Please include your Windows version, the CLI version (the first line printed by running `approov`
+with no arguments), the command you ran and its full output. For a Scoop-specific problem, `scoop info approov` is useful too.
 
 Issues are disabled here — this repository holds a single manifest, so
 [support@approov.io](mailto:support@approov.io) is the right route for everything.
