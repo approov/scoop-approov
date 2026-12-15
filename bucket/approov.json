@@ -1,5 +1,5 @@
 {
-    "version": "3.6.1",
+    "version": "3.7.1",
     "description": "Administration and integration tooling for the Approov mobile app attestation service",
     "homepage": "https://approov.io",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/approov/approov-cli/releases/download/v3.6.1/approov-3.6.1-windows-amd64.zip",
-            "hash": "03fd3aa4ecf2347afde505af0dd7773bda5b2dbcfb06641c79de275f8bc293e9"
+            "url": "https://github.com/approov/approov-cli/releases/download/v3.7.1/approov-3.7.1-windows-amd64.zip",
+            "hash": "7a4b0a25fc330520200d03b28b20872127ff1e1bd3d6e4b308b35a78f0f2be79"
         }
     },
     "bin": "approov.exe",
